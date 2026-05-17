@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: #080808;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: #080808;
+    color: #ffffff;
+    font-family:
+      Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg bg-gold px-4 py-2 text-sm font-black text-black transition hover:bg-[#e6c65a] disabled:pointer-events-none disabled:opacity-60;
+  }
+
+  .btn-ghost {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/[0.02] px-4 py-2 text-sm font-black text-white transition hover:border-gold/60 hover:text-gold disabled:pointer-events-none disabled:opacity-60;
+  }
+
+  .btn-danger {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-red-500/35 bg-red-500/10 px-4 py-2 text-sm font-black text-red-300 transition hover:bg-red-500/20;
+  }
+
+  .field-dark {
+    @apply w-full rounded-lg border border-white/15 bg-white/[0.07] px-4 py-3 text-sm font-semibold text-white outline-none transition placeholder:text-zinc-600 focus:border-gold/80 focus:ring-2 focus:ring-gold/20 disabled:opacity-60;
+  }
+
+  .field-dark option {
+    background: #181818;
+    color: #ffffff;
+  }
+
+  .no-spinner::-webkit-outer-spin-button,
+  .no-spinner::-webkit-inner-spin-button {
+    margin: 0;
+    -webkit-appearance: none;
+  }
+
+  .no-spinner {
+    appearance: textfield;
+    -moz-appearance: textfield;
+  }
+
+  .icon-dark {
+    @apply inline-grid h-9 w-9 place-items-center rounded-lg border border-white/10 bg-white/[0.04] text-zinc-300 transition hover:border-gold/50 hover:text-gold;
+  }
+
+  .side-icon {
+    @apply grid h-10 w-10 place-items-center rounded-lg text-zinc-600 transition hover:bg-white/[0.05] hover:text-gold;
+  }
+
+  .side-icon-active {
+    @apply bg-gold/20 text-gold;
+  }
+
+  .mobile-icon {
+    @apply flex min-h-12 flex-col items-center justify-center gap-1 rounded-lg text-[10px] font-bold text-zinc-600 transition;
+  }
+
+  .mobile-icon-active {
+    @apply bg-gold/15 text-gold;
+  }
+}
